@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -58,6 +59,7 @@ export default function RootLayout({
         style={{ fontFeatureSettings: '"ss03", "cv02", "cv11"' }}
       >
         {children}
+		<Analytics />
       </body>
     </html>
   );
