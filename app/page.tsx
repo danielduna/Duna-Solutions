@@ -371,21 +371,21 @@ export default function Home() {
                   "Game Tools",
                 ],
               },
-              {
-                title: "SPFx Events Webpart UI",
-                description:
-                  'Custom SharePoint Framework (SPFx) solution designed to hide the "Add Event" button on the default Events web part. Deployed to hub sites only for clean, centralised UI control.',
-                img: "/sharepoint-sppkg-project-thumb.png",
-                link: "https://github.com/danielduna/SPFX-Events-Webpart-UI",
-                tags: [
-                  "SPFx",
-                  "React",
-                  "TypeScript",
-                  "SharePoint Online",
-                  "CSS",
-                  "Hub Sites",
-                ],
-              },
+           {
+  title: "SharePoint Framework (SPFx) Projects",
+  description:
+    "A collection of custom SharePoint Framework web parts and extensions designed to enhance SharePoint Online functionality, customisation, and user experience.",
+  img: "/sharepoint-sppkg-project-thumb.png",
+  link: "https://github.com/danielduna/SPFx-Projects",
+  tags: [
+    "Git",
+    "SPFx",
+    "React",
+    "TypeScript",
+    "SharePoint Online",
+    "SCSS",
+  ],
+},
               {
                 title: "Power Platform Automation Flows",
                 description:
@@ -420,7 +420,7 @@ export default function Home() {
                 title: "Duna Solutions Portfolio",
                 description:
                   "Personal portfolio built with Next.js, TypeScript, and TailwindCSS. Highlights professional experience and projects with a clean, responsive design.",
-                img: "/icon.png",
+                img: "/duna-solutions-project-thumb.png",
                 link: "https://github.com/danielduna/Duna-Solutions",
                 tags: [
                   "Next.js",
