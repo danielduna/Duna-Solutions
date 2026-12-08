@@ -58,11 +58,10 @@ export default function Home() {
             className="text-slate-200 text-[1rem] font-semibold mt-3"
             style={{ letterSpacing: "-0.015em" }}
           >
-            Microsoft 365 & Modern Workplace Engineer
+            Senior Microsoft 365 & Modern Workplace Engineer
           </h2>
           <p className="text-slate-400 leading-relaxed max-w-md mt-6 text-[0.9rem]">
-            I design, automate, and manage secure cloud infrastructures powered
-            by Microsoft 365, Azure, and PowerShell.
+            I design, build and optimise secure enterprise cloud environments through Microsoft 365, Azure, endpoint management and automation.
           </p>
 
           <nav className="mt-12 flex flex-col space-y-5">
@@ -126,11 +125,10 @@ export default function Home() {
           Daniel Duna
         </h1>
         <h2 className="text-slate-300 text-base font-medium mt-2">
-          Microsoft 365 & Modern Workplace Engineer
+          Senior Microsoft 365 & Modern Workplace Engineer
         </h2>
         <p className="text-slate-400 leading-relaxed max-w-md mt-4 text-[0.95rem]">
-          I design, automate, and manage secure cloud infrastructures powered by
-          Microsoft 365, Azure, and PowerShell.
+          I design, build and optimise secure enterprise cloud environments through Microsoft 365, Azure, endpoint management and automation.
         </p>
 
         <div className="flex space-x-6 mt-6">
@@ -177,29 +175,15 @@ export default function Home() {
             className="space-y-6"
           >
             <p className="text-slate-300 leading-relaxed text-[0.95rem] tracking-wide">
-              I’m a Microsoft 365 & Modern Workplace Engineer passionate about
-              building efficient, secure, and user-focused digital environments.
-              My work sits at the intersection of collaboration, automation, and
-              user experience — transforming how teams connect and get things
-              done through modern Microsoft technologies.
+              I’m a Microsoft 365 & Modern Workplace Engineer with nearly eight years of experience across enterprise infrastructure, systems administration, cloud engineering and technical consultancy.
             </p>
 
             <p className="text-slate-400 leading-relaxed text-[0.95rem] tracking-wide">
-              Currently, I design and deliver solutions across the Microsoft 365
-              ecosystem at Silicon Reef, specialising in SharePoint, Power
-              Automate, and Microsoft Entra. I develop automation workflows,
-              streamline business processes, and implement best-practice
-              governance to help organisations simplify operations and work
-              smarter in the cloud.
+              Currently engaged as a Microsoft 365 Specialist at the University of Birmingham, I deliver solutions across Microsoft 365, Intune, Entra ID and SharePoint Online, focusing on enterprise deployments, security, governance and automation.
             </p>
 
             <p className="text-slate-400 leading-relaxed text-[0.95rem] tracking-wide">
-              With a background spanning support, systems engineering, and
-              consultancy, I bring a practical understanding of infrastructure
-              together with a strategic approach to problem-solving. Whether
-              optimising an existing environment or building something new, my
-              goal is always the same — create modern workplaces that are
-              intuitive, scalable, and built to empower people.
+              My experience spans cloud migrations, identity and access management, endpoint engineering, custom SharePoint development and business process automation. I combine hands-on engineering with a practical understanding of business requirements to deliver secure, scalable and reliable solutions.
             </p>
           </motion.div>
         </section>
@@ -224,53 +208,26 @@ export default function Home() {
   company: "University of Birmingham",
   link: "https://www.birmingham.ac.uk/",
   description:
-    "Working as a Microsoft 365 Specialist supporting and enhancing the University’s Microsoft 365 tenancy. Acting as a technical lead across service improvements and projects, with a focus on Intune device management, ServiceNow integration, Teams Rooms Pro, and knowledge article development. Supporting secure, scalable collaboration services across a large enterprise environment while ensuring governance, operational health, and user adoption across the M365 stack.",
-  tags: [
-    "Microsoft 365",
-    "Intune",
-    "ServiceNow",
-    "Teams Rooms Pro",
-    "Exchange Online",
-    "SharePoint Online",
-    "PowerShell",
-    "Knowledge Articles",
-    "Enterprise M365",
-  ],
+    "Delivering enterprise Microsoft 365 engineering and modern workplace solutions across a large university environment. Leading an Android Zero-Touch rollout targeting 700+ devices, integrating Teams Rooms into Intune management and supporting cloud security and governance initiatives. Developing custom SPFx solutions, PowerShell automation and Power Platform workflows alongside technical assessments, pilot implementations and service improvements.",
+  tags: ["Microsoft 365","Intune","Entra ID","Android Zero-Touch","Teams Rooms Pro","SPFx","PowerShell","Power Platform","Azure RMS","SharePoint Online","ServiceNow"],
 },
               {
                 date: "2024 — 2025",
-                role: "Microsoft 365 Support Analyst",
+                role: "Microsoft 365 Engineer",
                 company: "Silicon Reef",
                 link: "https://siliconreef.co.uk/",
                 description:
-                  "Providing second and third-line consultancy and support to clients across the Microsoft 365 stack. Delivering SharePoint specialism, Intune management, Power Automate solutions, and PowerShell automation while ensuring collaboration, compliance, and operational efficiency across enterprise environments.",
-                tags: [
-                  "M365 Stack",
-                  "PowerShell",
-                  "Power Automate",
-                  "SharePoint",
-                  "Intune",
-                  "JIRA",
-                  "SPFX",
-                  "JQL",
-                  "CSS",
-                ],
+                  "Delivered Microsoft 365 consultancy and cloud transformation solutions across enterprise client environments, specialising in SharePoint Online and Power Platform. Delivered tenant-to-tenant migration work using ShareGate, including content restructuring, information architecture and permissions management. Developed custom SPFx solutions, Power Automate workflows and PowerShell automation while implementing information protection and governance controls.",
+                tags: ["Microsoft 365","SharePoint Online","ShareGate","SPFx","React","TypeScript","Power Automate","PowerShell","Purview","Tenant Migrations","Information Architecture"],
               },
               {
                 date: "2021 — 2024",
-                role: "Third Line Senior Technical Support",
+                role: "Senior Technical Support (Third Line)",
                 company: "Carter Jonas",
                 link: "https://www.carterjonas.co.uk/",
                 description:
-                  "Provided 3rd-line support across a nationwide Microsoft 365 environment, leading complex incident resolution and acting as an escalation point for the IT support team. Managed Intune device deployments, automated processes with PowerShell, and supported hybrid Exchange and Active Directory environments. Collaborated closely with infrastructure teams to improve system reliability, streamline support operations, and enhance end-user experience.",
-                tags: [
-                  "M365 Stack",
-                  "Azure AD/ADDS",
-                  "Intune",
-                  "PowerShell",
-                  "Endpoint Manager",
-                  "Exchange Online",
-                ],
+                  "Delivered systems administration, infrastructure engineering and Microsoft 365 solutions across a nationwide enterprise environment. Managed hybrid identity, Active Directory, Exchange and endpoint services. Delivered on-premises to cloud migrations, including Exchange mailboxes and user data into OneDrive, alongside server replacements, office technology refreshes and infrastructure improvements. Acted as a senior technical escalation point for complex infrastructure and cloud incidents.",
+                tags: ["Systems Administration","Windows Server","Active Directory","Entra ID","Microsoft 365","Intune","Hybrid Exchange","PowerShell","Cloud Migrations","Infrastructure Engineering"],
               },
               {
                 date: "2019 — 2021",
@@ -357,21 +314,6 @@ export default function Home() {
           >
             {[
               {
-                title: "Oblivion Enchanting Altar",
-                description:
-                  "A web tool inspired by Oblivion’s enchanting system — built for fans preparing for the remaster. Lets players experiment with custom enchantments before jumping into the game. Built with React and TailwindCSS, deployed on Vercel.",
-                img: "/oblivion-project-thumb.png",
-                link: "https://www.oblivionenchantingaltar.com/",
-                tags: [
-                  "React",
-                  "TailwindCSS",
-                  "Vercel",
-                  "UI/UX Design",
-                  "JavaScript",
-                  "Game Tools",
-                ],
-              },
-           {
   title: "SharePoint Framework (SPFx) Projects",
   description:
     "A collection of custom SharePoint Framework web parts and extensions designed to enhance SharePoint Online functionality, customisation, and user experience.",
@@ -386,21 +328,6 @@ export default function Home() {
     "SCSS",
   ],
 },
-              {
-                title: "Power Platform Automation Flows",
-                description:
-                  "A collection of Power Automate flows designed to streamline collaboration and automate Microsoft 365 processes — including Event Approvals, Viva Engage Praise, and Service Health Notifications.",
-                img: "/power-platform-project-thumb.png",
-                link: "https://github.com/danielduna/PowerPlatform-Projects",
-                tags: [
-                  "Git",
-                  "Power Automate",
-                  "SharePoint Online",
-                  "Microsoft Graph",
-                  "JSON",
-                  "Automation",
-                ],
-              },
               {
                 title: "PowerShell Automation Scripts",
                 description:
@@ -417,6 +344,21 @@ export default function Home() {
                 ],
               },
               {
+                title: "Power Platform Automation Flows",
+                description:
+                  "A collection of Power Automate flows designed to streamline collaboration and automate Microsoft 365 processes — including Event Approvals, Viva Engage Praise, and Service Health Notifications.",
+                img: "/power-platform-project-thumb.png",
+                link: "https://github.com/danielduna/PowerPlatform-Projects",
+                tags: [
+                  "Git",
+                  "Power Automate",
+                  "SharePoint Online",
+                  "Microsoft Graph",
+                  "JSON",
+                  "Automation",
+                ],
+              },
+              {
                 title: "Duna Solutions Portfolio",
                 description:
                   "Personal portfolio built with Next.js, TypeScript, and TailwindCSS. Highlights professional experience and projects with a clean, responsive design.",
@@ -430,6 +372,21 @@ export default function Home() {
                   "UI/UX Design",
                   "Responsive Design",
                   "Portfolio",
+                ],
+              },
+              {
+                title: "Oblivion Enchanting Altar",
+                description:
+                  "A web tool inspired by Oblivion’s enchanting system — built for fans preparing for the remaster. Lets players experiment with custom enchantments before jumping into the game. Built with React and TailwindCSS, deployed on Vercel.",
+                img: "/oblivion-project-thumb.png",
+                link: "https://www.oblivionenchantingaltar.com/",
+                tags: [
+                  "React",
+                  "TailwindCSS",
+                  "Vercel",
+                  "UI/UX Design",
+                  "JavaScript",
+                  "Game Tools",
                 ],
               },
             ].map((project) => (
