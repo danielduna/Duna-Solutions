@@ -222,7 +222,7 @@ export default function Home() {
               },
               {
                 date: "2021 — 2024",
-                role: "Microsoft 365 Engineer (Senior Third Line)",
+                role: "Senior Technical Support (Third Line)",
                 company: "Carter Jonas",
                 link: "https://www.carterjonas.co.uk/",
                 description:
