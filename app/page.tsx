@@ -213,7 +213,7 @@ export default function Home() {
 },
               {
                 date: "2024 — 2025",
-                role: "Microsoft 365 Engineer (Support Analyst)",
+                role: "Microsoft 365 Engineer",
                 company: "Silicon Reef",
                 link: "https://siliconreef.co.uk/",
                 description:
