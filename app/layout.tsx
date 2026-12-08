@@ -10,8 +10,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Daniel Duna",
-  description: "Microsoft 365 & Modern Workplace Engineer Portfolio",
+  title: "Daniel Duna | Senior Microsoft 365 & Modern Workplace Engineer",
+  description: "Senior Microsoft 365 & Modern Workplace Engineer specialising in enterprise cloud, Intune, Entra ID and automation.",
   icons: {
     icon: [
       { url: "/favicon-v2.ico", type: "image/x-icon" },
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     shortcut: "/favicon-v2.ico",
   },
   openGraph: {
-    title: "Daniel Duna – Modern Workplace Engineer Portfolio",
+    title: "Daniel Duna – Senior Microsoft 365 & Modern Workplace Engineer",
     description:
-      "Explore Daniel Duna’s Microsoft 365, Cloud, and Automation portfolio projects.",
+      "Enterprise Microsoft 365 engineering, systems administration, cloud migrations, endpoint management and automation.",
     url: "https://www.dunasolutions.co.uk",
     siteName: "Daniel Duna Portfolio",
     images: [
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Daniel Duna – Modern Workplace Engineer Portfolio",
+    title: "Daniel Duna – Senior Microsoft 365 & Modern Workplace Engineer",
     description:
-      "Explore Daniel Duna’s Microsoft 365, Cloud, and Automation portfolio projects.",
+      "Enterprise Microsoft 365 engineering, systems administration, cloud migrations, endpoint management and automation.",
     images: ["/og-image.png"],
   },
 };
